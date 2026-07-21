@@ -17,13 +17,13 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ec036_000-jc.yaml, hash: 'sha256:27aed3268db065c3bceb131e70805b525b7c31a575bcd0835610300092fd7bda'}
+  - {seq: 0, filename: KR3ec036_000-jc.yaml, hash: 'sha256:980656bed85862fe4a4a9bf53b8e4dc793d0e5664b5f7289f6abf5e6df067c44'}
   - {seq: 1, filename: KR3ec036_001-jc.yaml, hash: 'sha256:be09d97ebc4d6ce6e48b124546d9cbd43fcb6a756d0a733dcabc08e750d62ef6'}
   - {seq: 2, filename: KR3ec036_002-jc.yaml, hash: 'sha256:348a8b4b218d4b53808cd9132f3c4a31dedf7a64ab3fde527d27918dd1cde51a'}
   - {seq: 3, filename: KR3ec036_003-jc.yaml, hash: 'sha256:bf44edb48adfc7987e5218f54ee25a1dcd0deed485545d4eb62063297b55baf7'}
   - {seq: 4, filename: KR3ec036_004-jc.yaml, hash: 'sha256:be1a04f290debfd31efbcaf3ebd79025949f328c48fd2404b4a90de6b3714cc4'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ec036_000-jc.markers.yaml, hash: 'sha256:fdade04df2e0afc5e9ad67ca1c79f849c1474dcbe2a7402f317a8af0925400f8'}
+  - {seq: 0, role: markers, filename: assets/KR3ec036_000-jc.markers.yaml, hash: 'sha256:aa42f3c34c9c5a9b86692024fc9600ebc5b57960bab0415b1db37ed92e56b263'}
   - {seq: 1, role: markers, filename: assets/KR3ec036_001-jc.markers.yaml, hash: 'sha256:ca8b79eb2fd2967e7206f2cf11a1b33f1d2c54043260a1088cdeee0e876e72c8'}
   - {seq: 2, role: markers, filename: assets/KR3ec036_002-jc.markers.yaml, hash: 'sha256:f692de77e6492fbb9c2c95ff04a6b19ac65c694a88e73b4542ed4223da91c958'}
   - {seq: 3, role: markers, filename: assets/KR3ec036_003-jc.markers.yaml, hash: 'sha256:1d582b5bfd1e64395c169bbac5015d879b3e39d6dd74f4cdab25c217e02acd9e'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ec036_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 539
   label: 藥性本草約言序
@@ -6959,4 +6959,4 @@ table_of_contents:
   label: 辣米
   type: section
   level: 3
-hash: sha256:fa6f33dc5d4a90dfb4e7eb28050b10ca4884e99974921c3bb14a16b4702ead90
+hash: sha256:5632d91151bfb1ad8f45b3a5a522b8cb4401aa77c071695b077ad718feb5e224
